@@ -1,0 +1,15 @@
+Amazon-like E-commerce Website for DevOps Practice
+I'll create a complete Amazon-like e-commerce application with all the code you need to practice DevOps. This includes frontend, backend, database, Docker setup, and CI/CD pipelines.
+
+amazon-clone-devops/
+
+├── frontend/                 # React.js frontend
+├── backend/                  # Node.js backend
+├── database/                 # MongoDB setup
+├── nginx/                   # Reverse proxy config
+├── docker/                  # Docker files
+├── kubernetes/              # K8s manifests
+├── terraform/               # Infrastructure as Code
+├── monitoring/              # Prometheus/Grafana
+├── .github/workflows/       # CI/CD pipelines
+└── scripts/                 # Deployment scripts
